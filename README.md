@@ -18,10 +18,10 @@ Estudiante de **Ingeniería de Software** en la Universidad Tecnológica del Per
 
 ### Tecnologías
 
-**Backend:** Java · Spring Boot · Spring Data JPA · PHP · Laravel
-**Frontend:** JavaScript · HTML · CSS · Tailwind CSS
-**Bases de datos:** PostgreSQL · MySQL · SQL Server
-**Herramientas:** Git · Docker · Postman · IntelliJ IDEA · VS Code
+- **Backend:** Java · Spring Boot · Spring Data JPA · PHP · Laravel
+- **Frontend:** JavaScript · HTML · CSS · Tailwind CSS
+- **Bases de datos:** PostgreSQL · MySQL · SQL Server
+- **Herramientas:** Git · Docker · Postman · IntelliJ IDEA · VS Code
 
 ### Contacto
 
