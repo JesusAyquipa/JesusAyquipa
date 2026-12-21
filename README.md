@@ -13,13 +13,14 @@ Estudiante de **Ingeniería de Software** en la Universidad Tecnológica del Per
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | [DivaWalk](https://github.com/JesusAyquipa/DivaWalk) | E-commerce de calzado con panel administrativo, inventario por talla y color y checkout por WhatsApp | Laravel 11, MySQL, Filament, Tailwind, Docker |
-| [NeuroFit-API](https://github.com/JesusAyquipa/NeuroFit-API) | API REST para gestionar pacientes, servicios y citas de un centro de terapia | Java 17, Spring Boot, JPA, PostgreSQL, Docker |
+| [NeuroFit-API](https://github.com/JesusAyquipa/NeuroFit-API) | API REST con login JWT para gestionar pacientes, servicios y citas de un centro de terapia | Java 17, Spring Boot, Spring Security, JPA, PostgreSQL, JUnit, Docker |
 | [NeuroFit-WEB](https://github.com/JesusAyquipa/NeuroFit-WEB) | Sitio responsivo que registra pacientes en la API | HTML, CSS, JavaScript, Tailwind |
+| [NeuroFit-Admin](https://github.com/JesusAyquipa/NeuroFit-Admin) | Panel administrativo con agenda, filtros, edición de citas y pacientes | React, Vite, JavaScript |
 
 ### Tecnologías
 
 - **Backend:** Java · Spring Boot · Spring Data JPA · PHP · Laravel
-- **Frontend:** JavaScript · HTML · CSS · Tailwind CSS
+- **Frontend:** JavaScript · React · HTML · CSS · Tailwind CSS
 - **Bases de datos:** PostgreSQL · MySQL · SQL Server
 - **Herramientas:** Git · Docker · Postman · IntelliJ IDEA · VS Code
 
